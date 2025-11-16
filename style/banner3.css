@@ -1,0 +1,50 @@
+.banner3{
+    padding: 0 5%;
+    margin: 0 0 5% 0;
+    gap: 40px;
+}
+.banner3 h1{
+    width: 46%;
+    text-align: center;
+    font-size: max(25px, 2.2vw);
+}
+.bnr-iconn1{
+    content: url(../ProjectAssets/Banner4/icon1.png);
+  
+}
+.bnr-iconn2{
+    content: url(../ProjectAssets/Banner4/icon2.png);
+   
+}
+.bnr-iconn3{
+    content: url(../ProjectAssets/Banner4/icon3.png);
+    
+}
+.bnr-iconn4{
+    content: url(../ProjectAssets/Banner4/icon4.png);
+   
+}
+.bnr-iconn5{
+    content: url(../ProjectAssets/Banner4/icon5.png);
+    
+}
+.bnr-iconn6{
+    content: url(../ProjectAssets/Banner4/icon6.png);
+    
+}
+.bnr-iconn7{
+    content: url(../ProjectAssets/Banner4/icon7.png);
+    
+}
+.bnr-icon{
+    width: 100%;
+    flex-wrap: wrap;
+    gap: max(30px, 4vw) max(40px, 8vw);
+}
+@media (max-width: 915px){
+    .banner3 h1{
+        width: 100%;
+        text-align: center;
+      
+    }
+}

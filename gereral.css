@@ -1,0 +1,36 @@
+body{
+    margin: 0;
+    font-family: "pop-reg";
+}
+@font-face{
+    font-family: "pop-reg";
+    src: url(./fonts/Poppins-Regular.woff);
+    display: swap;
+}
+@font-face{
+    font-family: "pop-med";
+    src: url("./fonts/Poppins-Medium.woff");
+    display: swap;
+}
+h1, h2, h3, h4, h5, h6{
+    font-family: "pop-med";
+}
+:root{
+    --main-color: #D94645;
+}
+.flex{
+    display: flex;
+    justify-content: center;
+    align-items:center ;
+}
+.flex-c{
+    display: flex;
+    justify-content: center;
+    align-items:center ;
+    flex-direction: column;
+}
+.flex-b{
+    display: flex;
+    justify-content: space-between;
+    align-items:center ;
+}

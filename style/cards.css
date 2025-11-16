@@ -1,0 +1,91 @@
+.cards{
+    padding: 0 5%;
+    margin: 5% 0 10% 0 ;
+    text-align: center;
+}
+.cards h1{
+    font-size: max(20px, 2vw);
+    margin: 0;
+}
+.cards-items{
+    margin-top: 40px;
+    width: 100%;
+    align-items: unset;
+    gap: 30px;
+}
+.card{
+    text-align: center;
+    border: 1px solid #ddd;
+    border-radius: max(15px, 1.5vw);
+    width: 22%;
+    gap: max(20px, 1.5vw) ;
+    padding: max(15px, 1.5vw) max(10px, 1.25vw);
+}
+.card h4{
+    margin: 0;
+    font-size: max(15px, 1.25vw);
+}
+.card p{
+    margin: 0;
+    line-height: 1.7;
+    font-size: max(14px, 0.85vw);
+}
+.crd-logo{
+    width: max(60px, 5vw);
+    height: max(60px, 5vw);
+    border-radius: 100%;
+    border: 1px solid #ddd;
+}
+.card:hover{
+    .crd-logo{
+        background-color: var(--main-color);
+        transition: 0.5s;
+    }
+    .crd-logoo{
+        filter: brightness(100);
+        transition: 0.5s;
+    }
+}
+.logoo1{
+    content: url(../ProjectAssets/Banner2/future\ \(2\).png);
+    width: 45%;
+
+}
+.logoo2{
+    content: url(../ProjectAssets/Banner2/graduation-cap.png);
+    width: 45%;
+}
+.logoo3{
+    content: url(../ProjectAssets/Banner2/lamp\ \(1\).png);
+    width: 45%;
+}
+@media (max-width:875px) {
+    .cards{
+        margin: 15% 0 10% 0;
+
+    }
+    .card{
+        width: 25%;
+    }
+}
+
+@media (max-width:775px) {
+    .cards-items{
+        flex-wrap: wrap;
+    }
+    .card{
+        width: 40%;
+    }
+}
+
+@media (max-width:490px) {
+    .card{
+        width: 80%;
+    }
+}
+
+@media (max-width:490px) {
+    .card{
+        width: 100%;
+    }
+}

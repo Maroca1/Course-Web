@@ -1,0 +1,113 @@
+.navbar{
+    height: max(80px, 5vw);
+    padding: 0 5%;
+}
+.hamburger-menu{
+    cursor: pointer;
+    display: none;
+    z-index: 10;
+}
+.hamburger-menu .line{
+    width: 30px;
+    height: 5px;
+    background: #000;
+}
+#Mobile-menu {
+    display: none;
+    background-color:  #858585;
+    color: white;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 450px;
+    height: 100vh;
+    padding-top: 60px;
+    z-index: 100; 
+}
+
+#Mobile-menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#Mobile-menu li {
+    padding: 15px;
+    text-align: center;
+}
+
+#Mobile-menu.active {
+    display: block;
+}
+.line2{
+    margin: 4px 0;
+    width: 25px !important;
+}
+.logo1{
+    gap: max(15px, 1.2vw);
+}
+.logo{
+    gap: max(15px, 1.2vw);
+}
+.logo1 h2 {
+    font-size: max(20px, 1.35vw);
+  }
+.logo h2 {
+    font-size: max(20px, 1.35vw);
+}
+.logo2{
+    content: url("../ProjectAssets/Navbar/Group\ 88.png");
+    gap: max(30px, 2vw);
+}
+.logoo{
+    content: url("../ProjectAssets/Navbar/Group\ 88.png");
+    gap: max(30px, 2vw);
+}
+.nav-links{
+    gap: max(15px, 1.5vw);
+}
+.nav-links a{
+    color: #000;
+    text-decoration: none;
+    font-size: max(14, 0.85vw);
+}
+.nav-auth{
+    gap: 20px;
+}
+.shop-icon{
+    content: url("../ProjectAssets/Navbar/711897.png");
+    width: max(22px, 1.35vw);
+}
+.nav-auth a{
+    text-decoration: none;
+    font-size: max(14px,00.85vw);
+}
+.login{
+    color: #000;
+}
+.register{
+    color: #ffffff;
+    width: max(80px, 5.5vw);
+    height: max(35px,2.25vw);
+    border-radius: 10px;
+    background: var(--main-color);
+}
+@media (max-width: 1024px) {
+    .navbar .nav-links {
+      display: none;
+    }
+  
+    .navbar .nav-auth {
+      display: none;
+    }
+  
+    .navbar .hamburger-menu {
+      display: block;
+    }
+  }
+  
+@media (max-width: 600px) {
+    #Mobile-menu{
+        width: 70%;
+    }
+}

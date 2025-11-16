@@ -1,0 +1,86 @@
+.banner2{
+    padding: 0 5% 0 5%;
+    margin: 40px 0 5% 0; 
+}
+.bn-leftt{
+    width: 50%;
+    padding-top: 20px;
+}
+.bn-imgg{
+    width: 75%;
+    content: url(../ProjectAssets/Banner3/pexels-rodnae-productions-6517095.png);
+    border-radius: max(20px, 5vw) 0 max(20px, 5vw) 0;
+}
+.bn-rightt{
+    width: 50%;
+    justify-content:unset;
+    align-items: unset;
+    gap: max(20px, 2vw);
+}
+.bn-rightt h1{
+    margin: 0;
+    font-size: max(25px, 2.25vw);
+    width: 70%;
+}
+.bn-rightt p{
+    margin: 0;
+    font-size: max(14px, 0.85vw);
+    width: 80%;
+    line-height: 1.7;
+
+}
+.bn-link{
+    font-size: max(14px, 00.85vw);
+    color: black;
+    justify-content: left;
+}
+.links-1{
+    color: #ffffff !important;
+    width: max(120px, 8vw);
+    height: max(45px, 3vw);
+    border-radius: 10px;
+    background: var(--main-color);
+    text-decoration: none;
+}
+
+@media (max-width:1060px) {
+
+    .bn-leftt .bn-imgg{
+        width: 90%;
+    }
+    .bn-rightt h1{
+        width: 100%;
+    }
+    .bn-rightt p{
+        width: 100%;
+    
+    }
+}
+@media (max-width:880px) {
+    .bn-leftt .bn-imgg{
+        width: 70%;
+    }
+    .banner2{
+        flex-direction: column;
+        padding: 8% 0 0 0;
+    }
+    .bn-leftt {
+        width: 90%;
+        padding: 0 5% !important;
+        align-items: center;
+        text-align: center;
+    }
+    .bn-rightt {
+        padding: 0 5%;
+        width: 70%;
+    }
+}
+
+@media (max-width:500px) {
+    .banner2{
+        padding: 0 0 0 0;
+    }
+    .bn-rightt{
+        width: 90%;
+    }
+}

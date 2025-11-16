@@ -1,0 +1,106 @@
+.banner{
+    padding: 0 0 0 5%;
+    margin: 40px 0 5% 0; 
+}
+.bn-left{
+    width: 50%;
+    justify-content:unset;
+    align-items: unset;
+    gap: max(20px, 2vw);
+}
+
+.bn-right{
+    width: 50%;
+    background-color: #FDF2F2;
+    padding-top: 20px;
+    position: relative;
+}
+.bn-left h1{
+    margin: 0;
+    font-size: max(25px, 2.25vw);
+    width: 70%;
+    
+}
+.bn-left p{ 
+    margin: 0;
+    width: 65%;
+}
+.bn-links{
+    justify-content: unset;
+    gap: 20px;
+}
+.bn-links a{
+    font-size: max(14px, 00.85vw);
+    text-decoration: none;
+    color: black;
+}
+.link-1{
+    color: #ffffff !important;
+    width: max(120px, 8vw);
+    height: max(45px, 3vw);
+    border-radius: 10px;
+    background: var(--main-color);
+}
+.link-2{
+    gap: 10px;
+}
+.arrow{
+    content: url(../ProjectAssets/Banner/right\ arrow.png);
+    width: max(16px, 1.05vw);
+}
+.bn-img{
+    width: 68%;
+    content: url(../ProjectAssets/Banner/Mask\ Group\ 1.png);
+}
+.flag{
+    width: max(40px, 3.7vw);
+    border-radius: 50%;
+}
+.flag-1{
+    content: url(../ProjectAssets/Banner/united-states-of-america.png);
+    top: 52%;
+    left: 10%;     
+    position: absolute;
+    
+}
+.flag-2{
+    content: url(../ProjectAssets/Banner/germany.png);
+    top: 70%;
+    left: -5%;
+    position: absolute;
+}
+
+
+@media (max-width:100px) {
+
+    .flag{
+        width: max(40px, 5vw);
+        border-radius: 100%;
+    }
+    
+}
+@media (max-width:780px) {
+    .banner{
+        flex-direction: column;
+        padding: 8% 0 0 0;
+    }
+    .bn-left {
+        width: 90%;
+        padding: 0 5% !important;
+        align-items: center;
+        text-align: center;
+    }
+    .bn-right {
+        padding: 0 5%;
+        width: 70%;
+    }
+}
+
+@media (max-width:500px) {
+    .banner{
+        padding: 0 0 0 0;
+    }
+    .bn-right{
+        width: 90%;
+    }
+}
